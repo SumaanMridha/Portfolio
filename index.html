@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sumon Hossain — Backend & AI Engineer</title>
+  <meta name="description" content="Sumon Hossain — CSE graduate from BUET building scalable backend systems, full-stack web apps and LLM-powered software.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Josefin+Sans:wght@300;400;600&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="top">
+    <a href="#top" class="brand"><span class="brand-script">Sumon</span> HOSSAIN</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#research">Research</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero-art reveal">
+        <!-- yellow zigzag -->
+        <svg class="deco zigzag" viewBox="0 0 40 200" aria-hidden="true">
+          <path d="M20 4 L34 22 L8 44 L34 66 L8 88 L34 110 L8 132 L34 154 L8 176 L22 196" />
+        </svg>
+        <!-- pink lash arc -->
+        <svg class="deco lash" viewBox="0 0 90 50" aria-hidden="true">
+          <path d="M8 40 Q45 8 82 40" />
+          <path d="M18 30 L10 14 M32 22 L28 4 M45 19 L45 1 M58 22 L62 4 M72 30 L80 14" />
+        </svg>
+
+        <div class="code-card">
+          <div class="code-bar"><i></i><i></i><i></i><span>Engineer.java</span></div>
+<pre><code><span class="k">@RestController</span>
+<span class="k">public class</span> <span class="t">Sumon</span> {
+
+  <span class="t">String</span> role  = <span class="s">"Backend &amp; AI Engineer"</span>;
+  <span class="t">String</span> school = <span class="s">"BUET · CSE '26"</span>;
+  <span class="t">String</span> now   = <span class="s">"TMT @ NAAFCO Pharma"</span>;
+
+  <span class="t">List</span>&lt;<span class="t">String</span>&gt; stack = List.of(
+    <span class="s">"Spring Boot"</span>, <span class="s">"React"</span>,
+    <span class="s">"PostgreSQL"</span>, <span class="s">"LangGraph"</span>
+  );
+
+  <span class="k">@GetMapping</span>(<span class="s">"/next"</span>)
+  <span class="t">String</span> <span class="f">build</span>() {
+    <span class="k">return</span> <span class="s">"something scalable"</span>;
+  }
+}</code></pre>
+        </div>
+
+        <svg class="deco chevrons" viewBox="0 0 280 28" aria-hidden="true">
+          <path d="M2 4 L14 14 L2 24 M20 4 L32 14 L20 24 M38 4 L50 14 L38 24 M56 4 L68 14 L56 24 M74 4 L86 14 L74 24 M92 4 L104 14 L92 24 M110 4 L122 14 L110 24 M128 4 L140 14 L128 24 M146 4 L158 14 L146 24 M164 4 L176 14 L164 24 M182 4 L194 14 L182 24 M200 4 L212 14 L200 24 M218 4 L230 14 L218 24 M236 4 L248 14 L236 24 M254 4 L266 14 L254 24" />
+        </svg>
+
+        <div class="portrait">
+          <img src="assets/sumon-formal.png" alt="Portrait of Sumon Hossain in a black suit">
+        </div>
+        <!-- pink squiggle -->
+        <svg class="deco squiggle" viewBox="0 0 150 30" aria-hidden="true">
+          <path d="M4 20 C14 2, 24 2, 30 18 S46 30, 54 14 S70 2, 80 18 S96 30, 104 14 S120 2, 130 18 S142 26, 146 20" />
+        </svg>
+      </div>
+
+      <div class="hero-text reveal">
+        <h1 class="script">Hey there! I'm Sumon.</h1>
+        <p class="lede">
+          I'm a Computer Science &amp; Engineering graduate from <strong>BUET</strong> who loves building
+          scalable backend systems, full-stack web apps, and AI-powered software. I'm currently a
+          <strong>Technical Management Trainee</strong> in the IT department at <strong>NAAFCO Pharma PLC</strong>.
+          On this page you'll find
+          the platforms I've shipped, the LLM agents I've wired together, and my research on adaptive
+          optimization algorithms.
+        </p>
+        <div class="cta">
+          <a href="#projects" class="btn btn-ink">See my work</a>
+          <a href="#contact" class="btn btn-line">Get in touch</a>
+        </div>
+        <ul class="hero-tags">
+          <li>Java · Spring Boot</li>
+          <li>React</li>
+          <li>LangChain · LangGraph</li>
+          <li>Docker · AWS S3</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about">
+      <div class="about-photo reveal">
+        <div class="photo-block"></div>
+        <img src="assets/sumon-casual.jpg" alt="Sumon Hossain standing in front of a lit sign" loading="lazy">
+      </div>
+      <div class="about-text reveal">
+        <p class="eyebrow">About me</p>
+        <h2>Backend at heart, <span class="script accent">curious</span> about AI.</h2>
+        <p>
+          I enjoy the parts of software most people never see: clean REST APIs, sensible database schemas,
+          authentication that actually holds up, and services that keep working when traffic grows.
+          I build mostly with <strong>Java and Spring Boot</strong> on the server and <strong>React</strong> on the client.
+        </p>
+        <p>
+          Lately I've been spending a lot of time on <strong>LLM applications</strong> — agentic workflows with
+          LangGraph, retrieval with vector databases, and turning messy, multi-step tasks into reliable pipelines.
+        </p>
+
+        <div class="edu">
+          <div class="edu-item">
+            <span class="edu-year">2022 – 2026</span>
+            <div>
+              <h3>B.Sc. in Computer Science &amp; Engineering</h3>
+              <p>Bangladesh University of Engineering and Technology (BUET)</p>
+            </div>
+          </div>
+          <div class="edu-item">
+            <span class="edu-year">2020</span>
+            <div>
+              <h3>Higher Secondary Certificate · GPA 5.00</h3>
+              <p>New Government Degree College, Rajshahi</p>
+            </div>
+          </div>
+          <div class="edu-item">
+            <span class="edu-year">2018</span>
+            <div>
+              <h3>Secondary School Certificate · GPA 5.00</h3>
+              <p>Jamirta High School</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section experience" id="experience">
+      <div class="section-head reveal">
+        <p class="eyebrow">Experience</p>
+        <h2>Where I'm <span class="script accent">working</span> now.</h2>
+      </div>
+
+      <article class="job reveal">
+        <div class="job-side">
+          <span class="job-badge">Current</span>
+          <span class="job-date">Sep 2026 – Present</span>
+        </div>
+        <div class="job-main">
+          <h3>Technical Management Trainee (TMT)</h3>
+          <p class="job-org"><a href="https://naafcopharma.com/" target="_blank" rel="noopener">NAAFCO Pharma PLC ↗</a> <span>·</span> IT Department · Dhaka</p>
+          <p>
+            Working in the IT department of a Dhaka-based, GMP and ISO 9001 certified pharmaceutical company
+            that makes human and animal health medicines.
+          </p>
+          <ul class="job-list">
+            <li><b>Full-stack development</b> — building and maintaining internal web applications for company teams.</li>
+            <li><b>ERP support</b> — supporting users and day-to-day operations on the company ERP system.</li>
+            <li><b>Networking &amp; servers</b> — helping run and troubleshoot the office network and server infrastructure.</li>
+            <li><b>Data reports</b> — preparing reports from business data to support decisions across departments.</li>
+            <li><b>Process automation</b> — automating repetitive manual workflows to save time and reduce errors.</li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <!-- ============ RESEARCH ============ -->
+    <section class="section research" id="research">
+      <div class="section-head reveal">
+        <p class="eyebrow">Thesis &amp; research</p>
+        <h2>Making optimizers <span class="script accent">smarter</span> about their own moves.</h2>
+      </div>
+
+      <article class="thesis reveal">
+        <div class="thesis-main">
+          <h3>Impact of Parameter Tuning and Operator Modifications on the Performance of a Hybrid Adaptive Operator Selection Algorithm</h3>
+          <p>
+            I designed and implemented <strong>PHAOS</strong> — the Progressive Hybrid Adaptive Operator Selection
+            framework — as three progressively enhanced variants. Each one learns which search operator to apply
+            as the run unfolds, blending exploration and exploitation to improve global search.
+          </p>
+          <p>
+            Through systematic parameter tuning and operator modification, the variants showed better robustness,
+            convergence behaviour, and solution quality.
+          </p>
+          <ul class="chips">
+            <li>Adaptive Operator Selection</li>
+            <li>Differential Evolution</li>
+            <li>Lévy Flight</li>
+            <li>Cauchy Mutation</li>
+            <li>Simulated Annealing</li>
+          </ul>
+        </div>
+        <div class="thesis-stats">
+          <div class="stat"><b>16</b><span>CEC2017 benchmark functions</span></div>
+          <div class="stat"><b>10D · 30D</b><span>search spaces evaluated</span></div>
+          <div class="stat"><b>30</b><span>independent runs each</span></div>
+          <div class="stat"><b>3</b><span>statistical tests — Wilcoxon, Friedman, Holm</span></div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section projects" id="projects">
+      <div class="section-head reveal">
+        <p class="eyebrow">Projects</p>
+        <h2>Things I've <span class="script accent">built</span>.</h2>
+      </div>
+
+      <div class="filters reveal" role="tablist" aria-label="Filter projects">
+        <button class="filter is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+        <button class="filter" data-filter="fullstack" role="tab" aria-selected="false">Full-stack</button>
+        <button class="filter" data-filter="ai" role="tab" aria-selected="false">AI &amp; LLM</button>
+        <button class="filter" data-filter="ml" role="tab" aria-selected="false">ML &amp; Academic</button>
+      </div>
+
+      <div class="grid">
+        <article class="card featured reveal" data-cat="fullstack">
+          <div class="card-top"><span class="tag tag-pink">Featured</span><span class="num">01</span></div>
+          <h3>Academy</h3>
+          <p class="sub">University management platform</p>
+          <p>
+            A full-stack platform for course management, assignment submission, grading, plagiarism detection,
+            and AI-powered learning assistance. Secure Spring Boot REST APIs with JWT and role-based access,
+            real-time messaging over WebSockets, and file storage on AWS S3.
+          </p>
+          <ul class="stack"><li>React</li><li>Spring Boot</li><li>PostgreSQL</li><li>JWT</li><li>WebSockets</li><li>AWS S3</li><li>Docker</li></ul>
+          <div class="links">
+            <a href="https://www.youtube.com/watch?v=q-VDarMtxJk" target="_blank" rel="noopener">▶ Watch demo</a>
+          </div>
+        </article>
+
+        <article class="card featured reveal" data-cat="fullstack">
+          <div class="card-top"><span class="tag tag-pink">Featured</span><span class="num">02</span></div>
+          <h3>Medisphere</h3>
+          <p class="sub">Digital book &amp; online club platform</p>
+          <p>
+            A digital library and online club platform with memberships, events, reviews, quizzes, and
+            personalised recommendations. REST APIs secured with Spring Security and JWT, backed by a
+            carefully designed MySQL schema running in Docker.
+          </p>
+          <ul class="stack"><li>Java</li><li>Spring Boot</li><li>Spring Security</li><li>MySQL</li><li>JWT</li><li>Docker</li></ul>
+          <div class="links">
+            <a href="https://www.youtube.com/watch?v=OUWr4qdbPJg" target="_blank" rel="noopener">▶ Watch demo</a>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="ai">
+          <div class="card-top"><span class="tag tag-yellow">AI agent</span><span class="num">03</span></div>
+          <h3>Python Developer Recruiter Agent</h3>
+          <p>
+            An agentic recruitment assistant that evaluates, ranks, and shortlists Python developer candidates.
+            Multi-step reasoning is orchestrated with LangGraph, with structured LLM prompting driving resume
+            evaluation and candidate comparison.
+          </p>
+          <ul class="stack"><li>Python</li><li>LangGraph</li><li>LangChain</li></ul>
+        </article>
+
+        <article class="card reveal" data-cat="ai">
+          <div class="card-top"><span class="tag tag-yellow">RAG</span><span class="num">04</span></div>
+          <h3>Medical Chatbot</h3>
+          <p>
+            A retrieval-augmented chatbot that answers medical questions from a reference knowledge base.
+            Documents are embedded and searched in Pinecone, and LLaMA-2-7B generates grounded answers
+            through a LangChain pipeline.
+          </p>
+          <ul class="stack"><li>Python</li><li>LangChain</li><li>Pinecone</li><li>LLaMA-2-7B</li></ul>
+        </article>
+
+        <article class="card reveal" data-cat="ai">
+          <div class="card-top"><span class="tag tag-yellow">AI agent</span><span class="num">05</span></div>
+          <h3>Scheduler Agent</h3>
+          <p>
+            An event-scheduling agent that tracks upcoming events and keeps registered members in the loop.
+            LangGraph coordinates event tracking and reminder generation, and reminder emails go out
+            automatically before each event.
+          </p>
+          <ul class="stack"><li>Python</li><li>LangGraph</li><li>LangChain</li></ul>
+        </article>
+
+        <article class="card reveal" data-cat="fullstack">
+          <div class="card-top"><span class="tag tag-ink">Full-stack</span><span class="num">06</span></div>
+          <h3>YouTube Clone</h3>
+          <p>
+            A video-sharing platform with uploads, playback, advertisements, groups, and short-form video.
+            Responsive React front end, Express REST APIs, and an Oracle Database behind it.
+          </p>
+          <ul class="stack"><li>React</li><li>Express</li><li>Oracle DB</li></ul>
+        </article>
+
+        <article class="card reveal" data-cat="ml">
+          <div class="card-top"><span class="tag tag-ink">ML / DL</span><span class="num">07</span></div>
+          <h3>Machine Learning Models</h3>
+          <p>
+            A CNN that classifies potato leaf diseases, a car price predictor, and an IPL match outcome
+            predictor — hands-on work across computer vision and supervised learning.
+          </p>
+          <ul class="stack"><li>Python</li><li>CNN</li><li>Scikit-Learn</li></ul>
+        </article>
+
+        <article class="card reveal" data-cat="ml">
+          <div class="card-top"><span class="tag tag-ink">Academic</span><span class="num">08</span></div>
+          <h3>Compiler, Desktop &amp; AI Demos</h3>
+          <p>
+            A custom compiler written in C++, JavaFX desktop applications, and React-based demos built on
+            the Gemini API.
+          </p>
+          <ul class="stack"><li>C++</li><li>JavaFX</li><li>React</li><li>Gemini</li></ul>
+        </article>
+      </div>
+
+      <p class="more reveal">More on <a href="https://github.com/SumaanMridha" target="_blank" rel="noopener">GitHub →</a></p>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section skills" id="skills">
+      <div class="section-head reveal">
+        <p class="eyebrow">Skills</p>
+        <h2>My <span class="script accent">toolbox</span>.</h2>
+      </div>
+      <div class="skill-grid">
+        <div class="skill-box reveal">
+          <h3>Languages</h3>
+          <ul class="chips"><li>Java</li><li>Python</li><li>JavaScript</li><li>C</li><li>C++</li><li>C#</li><li>HTML</li><li>CSS</li></ul>
+        </div>
+        <div class="skill-box reveal">
+          <h3>Frameworks &amp; libraries</h3>
+          <ul class="chips"><li>Spring Boot</li><li>Spring Security</li><li>React</li><li>Node.js</li><li>Express</li><li>LangChain</li><li>LangGraph</li><li>Scikit-Learn</li></ul>
+        </div>
+        <div class="skill-box reveal">
+          <h3>Databases</h3>
+          <ul class="chips"><li>PostgreSQL</li><li>MySQL</li><li>Oracle DB</li><li>Pinecone</li><li>Vector databases</li></ul>
+        </div>
+        <div class="skill-box reveal">
+          <h3>Tools &amp; platforms</h3>
+          <ul class="chips"><li>Git</li><li>Docker</li><li>AWS S3</li><li>Swagger / OpenAPI</li><li>Shell scripting</li><li>Cisco Packet Tracer</li></ul>
+        </div>
+      </div>
+
+      <div class="interests reveal">
+        <span class="script">I'm most excited about</span>
+        <ul>
+          <li>Backend engineering</li><li>Distributed systems</li><li>Applied AI</li><li>Full-stack development</li><li>LLM applications</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact">
+      <svg class="deco zigzag zigzag-c" viewBox="0 0 40 200" aria-hidden="true">
+        <path d="M20 4 L34 22 L8 44 L34 66 L8 88 L34 110 L8 132 L34 154 L8 176 L22 196" />
+      </svg>
+      <div class="contact-inner reveal">
+        <p class="eyebrow light">Contact</p>
+        <h2><span class="script">Let's build</span> something together.</h2>
+        <p>I'm always happy to talk about backend, full-stack, and applied-AI work. The fastest way to reach me is email.</p>
+        <a class="big-mail" href="mailto:suman.sinan@gmail.com">suman.sinan@gmail.com</a>
+        <ul class="socials">
+          <li><a href="https://github.com/SumaanMridha" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/sumon-hossain-8990a02a4" target="_blank" rel="noopener">LinkedIn</a></li>        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© <span id="year"></span> Sumon Hossain</span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
